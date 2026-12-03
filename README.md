@@ -285,10 +285,4 @@ The app is fully responsive with:
 
 MIT
 
-## Support
 
-For issues, suggestions, or questions about the Automotive Driving Test Simulator, please contact support or open an issue in the repository.
-
----
-
-**Built with ❤️ using v0 by Vercel**
